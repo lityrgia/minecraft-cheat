@@ -4,7 +4,7 @@
 #define DEBUG
 #include "src/cheat.hpp"
 
-bool __stdcall DllMain(HMODULE hModule, DWORD reasonCall, LPVOID lpReserved)
+BOOL APIENTRY DllMain(HMODULE hModule, DWORD reasonCall, LPVOID lpReserved)
 {
     if (reasonCall == DLL_PROCESS_ATTACH) {
         DisableThreadLibraryCalls(hModule);
@@ -15,6 +15,7 @@ bool __stdcall DllMain(HMODULE hModule, DWORD reasonCall, LPVOID lpReserved)
 
     }
     
-    return true;
+    return TRUE;
 }
+
 
